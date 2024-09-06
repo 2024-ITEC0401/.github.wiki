@@ -1,1 +1,1 @@
-Welcome to the .github wiki!
+종합설계프로젝트1 10팀
